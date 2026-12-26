@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "SATORU V1",
+  "packageName": "com.web2apk.satoruv1lm7e",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "audio",
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
